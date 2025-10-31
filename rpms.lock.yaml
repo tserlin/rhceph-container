@@ -837,13 +837,13 @@ arches:
     name: gnupg2-smime
     evr: 2.4.5-2.el10
     sourcerpm: gnupg2-2.4.5-2.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/l/ledmon-libs-1.1.0-1.el10.x86_64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/l/ledmon-libs-1.1.0-1.el10_0.1.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 45285
-    checksum: sha256:2d337ff2a665a7221a3855ca1a2cfa82919e20cc05bb251adc7ba948dc4bea6f
+    size: 43746
+    checksum: sha256:3cb2d429c02e3a2012d461c0286e82286cbe4556de3d779ab76074b1fae985fa
     name: ledmon-libs
-    evr: 1.1.0-1.el10
-    sourcerpm: ledmon-1.1.0-1.el10.src.rpm
+    evr: 1.1.0-1.el10_0.1
+    sourcerpm: ledmon-1.1.0-1.el10_0.1.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/l/libX11-1.8.10-1.el10.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 670376
@@ -3879,12 +3879,12 @@ arches:
     checksum: sha256:bd52e7f909f4f021d9ca1dd3d56f0ee0a1510790ecb1905686bdda47a8f3cfcc
     name: langpacks
     evr: 4.1-3.el10
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/l/ledmon-1.1.0-1.el10.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/l/ledmon-1.1.0-1.el10_0.1.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 169008
-    checksum: sha256:4fa15bbb98e05dde1d7bc57650663ded67bd491df1522ec5c08103f6d3bacbf9
+    size: 169660
+    checksum: sha256:3ab635f5e9dcaa7a6dca56dc1a95764a2faefad65d3feb8a55d34204da478078
     name: ledmon
-    evr: 1.1.0-1.el10
+    evr: 1.1.0-1.el10_0.1
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/l/libaio-0.3.111-22.el10.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
     size: 78442
